@@ -1,0 +1,9 @@
+Name: FishronDiamonds
+Author: Hydraabite Fishron (ign: TnCrowSucks)
+Special thanks to Valeriede for sharing his skin which has the same notes
+
+osu!std: - # khz Remilia Scarlet
+osu!mania:
+    Notes: OneDiamond
+osu!taiko:
+osu!catch:
